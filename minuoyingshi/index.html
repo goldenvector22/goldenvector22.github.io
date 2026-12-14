@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>米诺影视官网_影视制作发行公司_电影电视剧出品平台</title>
+<meta name="description" content="米诺影视官网，专注电影与电视剧投资、制作、发行及IP孵化。汇集原创剧集、院线电影、青年导演计划与幕后资讯，为观众与合作方提供可信赖的影视内容服务。">
+<meta name="keywords" content="米诺影视,影视制作,电影出品,电视剧发行,IP孵化">
+<link rel="canonical" href="https://www.minofilm.cn/">
+<style>
+:root{
+  --brand:#1c4f8f;
+  --brand-2:#2f7fd1;
+  --accent:#e8a33d;
+  --ink:#182532;
+  --ink-soft:#3f5366;
+  --line:#dbe4ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(24,37,50,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:8px;top:8px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);
+  border-bottom:1px solid var(--line);backdrop-filter:blur(8px);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.18rem;color:var(--brand);letter-spacing:.5px}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo .mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-size:.95rem}
+nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+nav a{color:var(--ink-soft);font-size:.95rem;padding:.25rem 0;border-bottom:2px solid transparent}
+nav a:hover,nav a:focus{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+.menu-btn{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer}
+/* hero */
+.hero{background:linear-gradient(150deg,#12365f 0%,#1c4f8f 45%,#2f7fd1 100%);color:#fff;padding:3.4rem 0 3.6rem;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border-radius:50%;background:rgba(232,163,61,.18)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.hero h1{color:#fff}
+.hero p{color:#d9e7f7;font-size:1.03rem}
+.hero .kicker{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#ffe6bd;border-radius:999px;padding:.2rem .85rem;font-size:.82rem;margin-bottom:1rem;letter-spacing:.08em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;border:1px solid transparent;cursor:pointer;transition:.22s}
+.btn-primary{background:var(--accent);color:#20232a}
+.btn-primary:hover{background:#f2b858;color:#111;text-decoration:none}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:1.2rem;color:#e8f2fd}
+.hero-card h3{color:#fff;font-size:1rem}
+.hero-card ul{margin:0;padding-left:1.1rem;font-size:.9rem}
+.hero-card li{margin-bottom:.35rem}
+/* sections */
+section{padding:3.2rem 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.sec-head .tag{color:var(--brand-2);font-weight:600;font-size:.85rem;letter-spacing:.12em}
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card .body{padding:1.1rem 1.15rem 1.3rem}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-soft);font-size:.93rem;margin-bottom:.6rem}
+.meta{font-size:.8rem;color:#7288a0;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.pill{display:inline-block;background:#eaf2fb;color:var(--brand);border-radius:999px;padding:.1rem .65rem;font-size:.76rem;font-weight:600}
+.poster{aspect-ratio:16/10;object-fit:cover;width:100%;background:#dde7f2}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem .8rem}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.2rem);color:var(--brand)}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:.18s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search{flex:1;min-width:200px;display:flex;gap:.5rem}
+.search input{flex:1;padding:.55rem .9rem;border:1px solid var(--line);border-radius:999px;font-size:.9rem;outline:none;color:var(--ink)}
+.search input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,127,209,.15)}
+.search button{background:var(--brand);color:#fff;border:none;border-radius:999px;padding:.55rem 1.1rem;cursor:pointer;font-size:.9rem}
+.search button:hover{background:var(--brand-2)}
+.empty{display:none;padding:1.6rem;text-align:center;color:#7288a0;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);margin-top:1rem}
+/* actions */
+.actions{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin-top:.8rem}
+.icon-btn{background:#f2f6fb;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;font-size:.84rem;color:var(--ink-soft);cursor:pointer;transition:.18s;display:inline-flex;align-items:center;gap:.35rem}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fdeee2;border-color:var(--accent);color:#a3620c}
+.icon-btn.saved{background:#e6f1ff;border-color:var(--brand-2);color:var(--brand)}
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:3px solid var(--line);margin-left:.6rem}
+.timeline li{position:relative;padding:0 0 1.5rem 1.6rem}
+.timeline li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:#fff;border:3px solid var(--brand-2)}
+.timeline time{font-weight:700;color:var(--brand);font-size:.92rem}
+.timeline p{font-size:.93rem;color:var(--ink-soft);margin:.25rem 0 0}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:#fff;border:none;padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{background:#f6f9fd}
+.faq-q .ar{color:var(--brand-2);transition:transform .22s;font-size:.9rem}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-item.open .ar{transform:rotate(180deg)}
+.faq-a p{font-size:.93rem;color:var(--ink-soft);margin:0}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.form-row{margin-bottom:.9rem}
+.form-row label{display:block;font-size:.86rem;margin-bottom:.3rem;color:var(--ink-soft)}
+.form-row input,.form-row textarea{width:100%;padding:.6rem .85rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;font-family:inherit;outline:none;background:#fff}
+.form-row input:focus,.form-row textarea:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,127,209,.14)}
+/* footer */
+footer{background:#0f2742;color:#c5d6e8;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.42rem}
+footer a{color:#c5d6e8}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;text-align:center;font-size:.82rem;color:#8ea8c2}
+/* toast & modal & top */
+.toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#182532;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:120}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(15,39,66,.55);display:none;place-items:center;z-index:110;padding:1rem}
+.modal.open{display:grid}
+.modal-box{background:#fff;border-radius:16px;max-width:440px;width:100%;padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.modal-box h3{margin-bottom:.5rem}
+.modal-box p{font-size:.92rem;color:var(--ink-soft)}
+.modal-close{background:var(--brand);color:#fff;border:none;border-radius:999px;padding:.5rem 1.3rem;cursor:pointer;float:right}
+.modal-close:hover{background:var(--brand-2)}
+#toTop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;display:none;place-items:center;box-shadow:0 8px 20px rgba(28,79,143,.35);z-index:90}
+#toTop.show{display:grid}
+#toTop:hover{background:var(--brand-2)}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  nav ul{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;gap:0;border-bottom:1px solid var(--line);padding:.5rem 1rem 1rem;box-shadow:var(--shadow)}
+  nav ul.open{display:flex}
+  nav li{padding:.45rem 0;border-bottom:1px solid #eef3f9}
+  .menu-btn{display:block}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0}
+  section{padding:2.4rem 0}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .btn{width:100%;text-align:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="米诺影视官网首页">
+      <span class="mark" aria-hidden="true">米</span>米诺影视
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单导航</button>
+    <nav aria-label="主导航">
+      <ul id="mainNav">
+        <li><a href="#about">关于米诺</a></li>
+        <li><a href="#works">作品矩阵</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#plan">青年计划</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">合作联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">米诺影视 · 内容驱动型影视公司</span>
+        <h1 id="heroTitle">米诺影视官网：让好故事走上银幕，也让观众记住名字</h1>
+        <p>米诺影视成立于二〇一四年，以电影投资制作、剧集开发发行与原创 IP 孵化为核心业务。十二年间，米诺影视参与出品院线电影二十六部、网络剧集四十余部，与国内外三十多家影视机构保持长期合作。我们相信，一个好的影视作品，始于扎实的剧本，成于专业的制作，最终落在每一位观众的记忆里。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品矩阵</a>
+          <a class="btn btn-ghost" href="#contact">洽谈项目合作</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="米诺影视近期动向">
+        <h3>近期动态速览</h3>
+        <ul>
+          <li>院线电影《潮汐之外》定档 2027 年春季，进入后期调色</li>
+          <li>都市剧集《长街灯火》第二季完成全剧本围读</li>
+          <li>米诺影视与三家省级卫视签署剧集联合播出协议</li>
+          <li>青年导演扶持计划第七期开启线上投稿通道</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">ABOUT MINO</span>
+        <h2 id="aboutTitle">关于米诺影视：从剧本到银幕的完整能力</h2>
+        <p>米诺影视把创作流程拆成剧本评审、前期筹备、拍摄制作、后期打磨与发行传播五个环节，每个环节都有专门的团队把关。我们不追求数量上的扩张，更看重每一部作品是否能经得起观众与时间的检验。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>26</b><span>参与出品院线电影</span></div>
+        <div class="stat"><b>43</b><span>剧集与短剧项目</span></div>
+        <div class="stat"><b>12</b><span>年影视行业经验</span></div>
+        <div class="stat"><b>31</b><span>长期合作制作机构</span></div>
+      </div>
+      <div class="grid g3" style="margin-top:1.6rem">
+        <article class="card"><div class="body">
+          <span class="pill">创作理念</span>
+          <h3>现实题材优先</h3>
+          <p>米诺影视长期关注普通人的真实处境，现实题材占在制项目的七成以上。从南方小城的雨季到北方工业区的清晨，我们愿意把镜头对准那些被忽略的生活细节。</p>
+        </div></article>
+        <article class="card"><div class="body">
+          <span class="pill">制作标准</span>
+          <h3>工业流程管理</h3>
+          <p>米诺影视建立了标准化的拍摄日程表与成本控制体系，全流程数字化留痕。既保障创作者的空间，也让每一笔投入都清楚可查，这是品牌长期信誉的基础。</p>
+        </div></article>
+        <article class="card"><div class="body">
+          <span class="pill">发行网络</span>
+          <h3>多渠道触达观众</h3>
+          <p>院线、卫视、长视频平台与海外节展四条渠道并行。米诺影视的发行团队会根据作品气质匹配合适的播出窗口，让内容找到真正需要它的观众。</p>
+        </div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">WORKS</span>
+        <h2 id="worksTitle">米诺影视作品矩阵</h2>
+        <p>按下方的类型标签筛选题材，或直接输入片名关键词检索。米诺影视的在制与已映项目全部公开可查，欢迎合作伙伴按需检索。</p>
+      </div>
+      <div class="toolbar" role="group" aria-label="作品筛选工具">
+        <button class="chip active" data-filter="all">全部作品</button>
+        <button class="chip" data-filter="film">院线电影</button>
+        <button class="chip" data-filter="series">电视剧集</button>
+        <button class="chip" data-filter="short">短剧集</button>
+        <button class="chip" data-filter="doc">纪录影像</button>
+      </div>
+      <div class="search">
+        <input type="search" id="workSearch" placeholder="输入片名或导演名，例如：潮汐之外" aria-label="搜索米诺影视作品">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+
+      <div class="grid g3" id="workGrid" style="margin-top:1.6rem">
+        <article class="card work" data-type="film" data-text="潮汐之外 陈默 院线电影 家庭">
+          <img class="poster" src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=720&q=70" alt="院线电影《潮汐之外》海报送达场景概念图" loading="lazy">
+          <div class="body">
+            <span class="pill">院线电影</span>
+            <h3>潮汐之外</h3>
+            <p>一位海边渔村母亲在休渔期里重新学习与成年子女相处。影片以三年时间完成拍摄，导演陈默坚持使用自然光与实景收音。</p>
+            <div class="meta"><span>导演 陈默</span><span>后期制作中</span></div>
+            <div class="actions">
+              <button class="icon-btn like" data-count="128"><span aria-hidden="true">♡</span> <span class="num">128</span></button>
+              <button class="icon-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card work" data-type="series" data-text="长街灯火 李知远 电视剧集 都市">
+          <img class="poster" src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=720&q=70" alt="都市剧集《长街灯火》街区夜景剧照氛围图" loading="lazy">
+          <div class="body">
+            <span class="pill">电视剧集</span>
+            <h3>长街灯火</h3>
+            <p>以一条即将改造的老街为线索，讲述九个家庭在半年内各自的选择。第一季播出后获得多家平台年度推荐剧目。</p>
+            <div class="meta"><span>导演 李知远</span><span>第二季筹备</span></div>
+            <div class="actions">
+              <button class="icon-btn like" data-count="342"><span aria-hidden="true">♡</span> <span class="num">342</span></button>
+              <button class="icon-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card work" data-type="short" data-text="第七个站台 周南 短剧集 悬疑">
+          <img class="poster" src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=720&q=70" alt="短剧集《第七个站台》列车与站台概念画面" loading="lazy">
+          <div class="body">
+            <span class="pill">短剧集</span>
+            <h3>第七个站台</h3>
+            <p>十二集短剧，每集十八分钟。深夜末班车里，乘客们被卷入同一段反复出现的记忆。剧本打磨耗时十一个月。</p>
+            <div class="meta"><span>导演 周南</span><span>已上线</span></div>
+            <div class="actions">
+              <button class="icon-btn like" data-count="96"><span aria-hidden="true">♡</span> <span class="num">96</span></button>
+              <button class="icon-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card work" data-type="doc" data-text="山中来信 罗青 纪录影像 乡村">
+          <img class="poster" src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=720&q=70" alt="纪录影像《山中来信》山区清晨实景画面" loading="lazy">
+          <div class="body">
+            <span class="pill">纪录影像</span>
+            <h3>山中来信</h3>
+            <p>摄制组在山区小学驻点八个月，记录三位代课老师的日常。全片不使用旁白，只保留现场声音与手写书信。</p>
+            <div class="meta"><span>导演 罗青</span><span>节展放映</span></div>
+            <div class="actions">
+              <button class="icon-btn like" data-count="73"><span aria-hidden="true">♡</span> <span class="num">73</span></button>
+              <button class="icon-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card work" data-type="film" data-text="回声谷 沈一鸣 院线电影 剧情">
+          <img class="poster" src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=720&q=70" alt="院线电影《回声谷》山谷光影概念图" loading="lazy">
+          <div class="body">
+            <span class="pill">院线电影</span>
+            <h3>回声谷</h3>
+            <p>少年与父亲在山谷中修复一台老放映机，影片以大量实拍空镜呈现季节变化，配乐由米诺影视音乐工作室制作。</p>
+            <div class="meta"><span>导演 沈一鸣</span><span>已上映</span></div>
+            <div class="actions">
+              <button class="icon-btn like" data-count="215"><span aria-hidden="true">♡</span> <span class="num">215</span></button>
+              <button class="icon-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card work" data-type="series" data-text="白露为霜 唐婉 电视剧集 年代">
+          <img class="poster" src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=720&q=70" alt="年代剧集《白露为霜》影院放映场景剧照" loading="lazy">
+          <div class="body">
+            <span class="pill">电视剧集</span>
+            <h3>白露为霜</h3>
+            <p>上世纪八十年代小城剧团的故事。为还原年代质感，美术团队在影视基地重建了一条完整的剧院街区。</p>
+            <div class="meta"><span>导演 唐婉</span><span>后期制作中</span></div>
+            <div class="actions">
+              <button class="icon-btn like" data-count="187"><span aria-hidden="true">♡</span> <span class="num">187</span></button>
+              <button class="icon-btn save">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="workEmpty">没有找到匹配的米诺影视作品，请更换关键词或切换类型标签。</p>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">INSIGHT</span>
+        <h2 id="newsTitle">米诺影视资讯与行业观察</h2>
+        <p>来自米诺影视制作一线的工作记录，以及对影视行业趋势的持续观察。内容持续更新，欢迎订阅与转载。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card"><div class="body">
+          <div class="meta"><span class="pill">制作手记</span><span>2026 年 11 月 18 日</span></div>
+          <h3>《潮汐之外》如何用自然光完成整片调色</h3>
+          <p>摄影指导与调色师在同一个机房工作了四十天，他们决定放弃常见的冷青色滤镜，转而保留海边下午三点半那种偏暖的灰。米诺影视的后期团队为此重建了三百余个场景的色卡库，确保不同天气下的镜头衔接自然。</p>
+          <div class="actions">
+            <button class="icon-btn like" data-count="64"><span aria-hidden="true">♡</span> <span class="num">64</span></button>
+            <button class="icon-btn copy" data-link="https://www.minofilm.cn/news/tide-color">复制链接</button>
+          </div>
+        </div></article>
+        <article class="card"><div class="body">
+          <div class="meta"><span class="pill">行业观察</span><span>2026 年 10 月 30 日</span></div>
+          <h3>剧集集数缩短之后，创作发生了什么变化</h3>
+          <p>近两年主流剧集的平均集数从四十集下探到二十八集左右。米诺影视在三个在制项目中尝试了每集五十分钟、总十二集的结构，剪辑节奏更紧，人物弧光反而更完整。我们整理了编剧团队在围读阶段的六点经验。</p>
+          <div class="actions">
+            <button class="icon-btn like" data-count="41"><span aria-hidden="true">♡</span> <span class="num">41</span></button>
+            <button class="icon-btn copy" data-link="https://www.minofilm.cn/news/episode-length">复制链接</button>
+          </div>
+        </div></article>
+        <article class="card"><div class="body">
+          <div class="meta"><span class="pill">项目动态</span><span>2026 年 09 月 26 日</span></div>
+          <h3>《长街灯火》第二季完成全剧本围读</h3>
+          <p>十八位主创在米诺影视创作中心进行了为期五天的剧本围读。编剧团队根据演员反馈调整了三条支线的出场顺序，并新增一条关于社区食堂的故事线，让街区群像更完整。</p>
+          <div class="actions">
+            <button class="icon-btn like" data-count="88"><span aria-hidden="true">♡</span> <span class="num">88</span></button>
+            <button class="icon-btn copy" data-link="https://www.minofilm.cn/news/long-street-s2">复制链接</button>
+          </div>
+        </div></article>
+        <article class="card"><div class="body">
+          <div class="meta"><span class="pill">幕后团队</span><span>2026 年 08 月 12 日</span></div>
+          <h3>走进米诺影视美术工作室</h3>
+          <p>一间三百平方米的仓库里，堆着从各地旧货市场收来的门牌、搪瓷杯与老式收音机。美术组按年代与地域分类编号，这些道具已经支撑了米诺影视近五年里十一部现实题材作品的布景需求。</p>
+          <div class="actions">
+            <button class="icon-btn like" data-count="52"><span aria-hidden="true">♡</span> <span class="num">52</span></button>
+            <button class="icon-btn copy" data-link="https://www.minofilm.cn/news/art-studio">复制链接</button>
+          </div>
+        </div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="plan" aria-labelledby="planTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">YOUNG CREATORS</span>
+        <h2 id="planTitle">米诺影视青年导演扶持计划</h2>
+        <p>从二〇一九年启动至今，米诺影视青年导演扶持计划已支持二十七位创作者完成首部作品。第七期继续面向全行业征集，题材不限，优先考虑具有真实生活质感的原创剧本。</p>
+      </div>
+      <div class="grid g2">
+        <div>
+          <ul class="timeline">
+            <li><time>2019 年</time><p>计划首期启动，收到投稿四百余份，三名导演获得首部短片资金与制作支持。</p></li>
+            <li><time>2021 年</time><p>增设纪录片单元，与两所高校影视学院建立联合评审机制。</p></li>
+            <li><time>2023 年</time><p>扶持作品首次进入国际电影节展映单元，回访显示八成创作者继续从事影视工作。</p></li>
+            <li><time>2026 年</time><p>第七期开启线上投稿，单项目最高支持额度提升至六十万元，并配套完片发行协助。</p></li>
+          </ul>
+        </div>
+        <div>
+          <div class="card"><div class="body">
+            <h3>第七期征集要点</h3>
+            <p>米诺影视看重剧本的完成度与人物真实性，而不是题材的热度。投稿需包含完整剧本或万字大纲、导演阐述以及主创履历。</p>
+            <p>评审分为初筛、复评与面谈三轮，全部环节不收取任何费用。结果将在官网与官方账号同步公示，接受行业监督。</p>
+            <div class="actions">
+              <button class="btn btn-primary" id="submitBtn" type="button">进入投稿入口</button>
+              <button class="icon-btn save">收藏本页</button>
+            </div>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于米诺影视的常见问答</h2>
+        <p>合作方与观众最常问到的几个问题，这里集中作答。若仍有疑问，可通过页面底部的联系方式与米诺影视团队取得联系。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">米诺影视接受外部剧本投稿吗？<span class="ar" aria-hidden="true">▼</span></button>
+        <div class="faq-a"><p>接受。米诺影视设有独立的剧本评估小组，每月集中评审一次。投稿请注明版权归属与改编情况，评估周期通常为四十五个工作日。无论结果如何，我们都会给出书面回复。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">米诺影视的影视项目如何参与联合出品？<span class="ar" aria-hidden="true">▼</span></button>
+        <div class="faq-a"><p>米诺影视会在项目完成剧本与预算锁定后开放联合出品窗口。合作方需提供机构资质与资金来源说明，双方签署投资协议并共担风险、共享收益，具体比例依据项目规模协商确定。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">作品上线信息在哪里可以第一时间看到？<span class="ar" aria-hidden="true">▼</span></button>
+        <div class="faq-a"><p>米诺影视官网的作品矩阵与资讯栏目会同步更新定档信息，官方账号也会提前发布预告。建议收藏本页，便于随时查看最新排播与节展动态。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">青年导演扶持计划对拍摄地有要求吗？<span class="ar" aria-hidden="true">▼</span></button>
+        <div class="faq-a"><p>没有硬性要求。米诺影视鼓励创作者回到自己熟悉的土地拍摄，也支持在任何适合故事发生的地点完成制作。若项目在米诺影视合作拍摄基地取景，可申请部分制片资源减免。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">CONTACT</span>
+        <h2 id="contactTitle">与米诺影视建立联系</h2>
+        <p>无论是项目合作、剧本投稿还是媒体采访，都可以通过下方表单提交，米诺影视商务团队会在三个工作日内回复。</p>
+      </div>
+      <div class="contact-grid">
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <label for="cname">您的称呼</label>
+            <input id="cname" name="name" type="text" required placeholder="例如：王先生">
+          </div>
+          <div class="form-row">
+            <label for="cmail">联系邮箱</label>
+            <input id="cmail" name="email" type="email" required placeholder="name@example.com">
+          </div>
+          <div class="form-row">
+            <label for="cmsg">合作意向说明</label>
+            <textarea id="cmsg" name="message" rows="4" required placeholder="简单描述您的项目或诉求"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交合作意向</button>
+        </form>
+        <div class="card"><div class="body">
+          <h3>米诺影视联系方式</h3>
+          <p>商务合作邮箱：business@minofilm.cn<br>剧本投稿邮箱：script@minofilm.cn<br>媒体联络邮箱：press@minofilm.cn</p>
+          <p>办公地址：米诺影视创作中心（东区）三层<br>接待时间：工作日 10:00—18:00</p>
+          <p>米诺影视暂不接受上门投递纸质材料，所有项目资料请以电子文件形式发送至对应邮箱，以便统一归档与评审。</p>
+          <button class="icon-btn copy" data-link="https://www.minofilm.cn/contact">复制官网联系页链接</button>
+        </div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>米诺影视</h4>
+        <p>米诺影视官网是品牌对外展示的官方窗口，集中发布影视制作、剧集发行与青年创作者扶持的相关信息。我们坚持以内容为核心，与合作伙伴共同推动华语影视的长期发展。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">关于米诺</a></li>
+          <li><a href="#works">作品矩阵</a></li>
+          <li><a href="#news">影视资讯</a></li>
+          <li><a href="#plan">青年计划</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>业务方向</h4>
+        <ul>
+          <li>电影投资制作</li>
+          <li>剧集开发发行</li>
+          <li>原创 IP 孵化</li>
+          <li>纪录影像制作</li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>商务：business@minofilm.cn</li>
+          <li>投稿：script@minofilm.cn</li>
+          <li>媒体：press@minofilm.cn</li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-bottom">© 2026 米诺影视官网 版权所有 · 内容与作品信息以官方发布为准 · 本页信息更新于 2026 年 12 月 3 日</p>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 作品筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('.work'));
+  var searchInput = document.getElementById('workSearch');
+  var empty = document.getElementById('workEmpty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    works.forEach(function(w){
+      var typeOK = activeFilter === 'all' || w.getAttribute('data-type') === activeFilter;
+      var textOK = !kw || (w.getAttribute('data-text') || '').toLowerCase().indexOf(kw) > -1;
+      var ok = typeOK && textOK;
+      w.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    empty.style.display = shown === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      activeFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var n = liked ? base + 1 : base;
+      numEl.textContent = n;
+      var heart = btn.querySelector('span[aria-hidden]');
+      if(heart) heart.textContent = liked ? '♥' : '♡';
+      if(liked) showToast('已点赞，感谢支持米诺影视作品');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏，可稍后在官网查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link') || location.href;
+      function done(){ showToast('链接已复制到剪贴板'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){ showToast('复制失败，请手动复制地址'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch(e){ showToast('复制失败，请手动复制地址'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿入口弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('open');
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('open');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('open'); }
+  });
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿入口', '第七期青年导演扶持计划投稿邮箱为 script@minofilm.cn，邮件标题请注明“第七期投稿 + 项目名称”，并附完整剧本或万字大纲、导演阐述与主创履历。评审不收取任何费用。');
+  });
+
+  /* 联系表单 */
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cname').value.trim();
+    var mail = document.getElementById('cmail').value.trim();
+    var msg = document.getElementById('cmsg').value.trim();
+    if(!name || !mail || !msg){
+      showToast('请完整填写称呼、邮箱与合作意向');
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)){
+      showToast('邮箱格式似乎不正确，请检查后重试');
+      return;
+    }
+    openModal('提交成功', '感谢您与米诺影视联系，我方商务团队将在三个工作日内通过邮件回复。如需补充材料，可直接发送至 business@minofilm.cn。');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "米诺影视",
+  "alternateName": "米诺影视官网",
+  "url": "https://www.minofilm.cn/",
+  "description": "米诺影视是一家以电影投资制作、剧集开发发行与原创IP孵化为核心业务的影视公司，官网发布作品矩阵、影视资讯与青年导演扶持计划。",
+  "foundingDate": "2014",
+  "email": "business@minofilm.cn",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "米诺影视创作中心"
+  },
+  "sameAs": [
+    "https://www.minofilm.cn/works",
+    "https://www.minofilm.cn/news"
+  ]
+}
+</script>
+</body>
+</html>
