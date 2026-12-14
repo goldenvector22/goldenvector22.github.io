@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白鹿的尿眼_白鹿的个人资料与生活_白鹿粉丝资讯站</title>
+<meta name="description" content="白鹿的尿眼是演员白鹿的个人粉丝资讯站，整理白鹿的个人资料、影视作品、生活日常与粉丝互动内容，提供白鹿最新动态、作品盘点与粉丝交流。">
+<meta name="keywords" content="白鹿的尿眼,白鹿,白鹿资料,白鹿作品,白鹿粉丝">
+<link rel="canonical" href="https://www.bailudeyuanyan.example.com/">
+<style>
+:root{
+  --brand:#5b6cff;
+  --brand-deep:#3a49d6;
+  --brand-soft:#eef0ff;
+  --accent:#ff9a6c;
+  --ink:#1d2233;
+  --ink-2:#4a5266;
+  --line:#e2e5f0;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(37,47,99,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;border-radius:0 0 8px 0;z-index:999}
+.skip:focus{left:0}
+
+/* header */
+header.site-head{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:8px;
+}
+.logo .dot{
+  width:10px;height:10px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+nav.main-nav ul{display:flex;gap:6px;flex-wrap:wrap}
+nav.main-nav a{
+  display:inline-block;padding:8px 14px;border-radius:999px;
+  color:var(--ink-2);font-size:.94rem;font-weight:500;
+  transition:background .25s,color .25s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{
+  background:var(--brand-soft);color:var(--brand-deep);text-decoration:none;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:none;border-radius:10px;
+  padding:8px 12px;font-size:1.1rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 400px at 85% -10%,rgba(91,108,255,.18),transparent 60%),
+    radial-gradient(900px 360px at 5% 110%,rgba(255,154,108,.20),transparent 60%),
+    #fbfbff;
+  padding:56px 0 48px;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:2.15rem;line-height:1.35;font-weight:800;letter-spacing:.5px}
+.hero h1 .hl{color:var(--brand-deep)}
+.hero .lead{margin-top:16px;color:var(--ink-2);font-size:1.03rem;max-width:56ch}
+.hero-tags{margin-top:20px;display:flex;gap:10px;flex-wrap:wrap}
+.tag{
+  background:var(--card);border:1px solid var(--line);color:var(--ink-2);
+  padding:5px 12px;border-radius:999px;font-size:.85rem;
+}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow)}
+.hero-caption{
+  position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.94);
+  border-radius:12px;padding:8px 14px;font-size:.85rem;color:var(--ink-2);
+  box-shadow:0 6px 16px rgba(37,47,99,.12);
+}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-deep)}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* sections */
+section{padding:64px 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{margin-bottom:32px;max-width:70ch}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand-deep);
+  background:var(--brand-soft);padding:4px 12px;border-radius:999px;margin-bottom:12px;font-weight:600;
+}
+.sec-head h2{font-size:1.75rem;line-height:1.4;font-weight:800}
+.sec-head p{margin-top:10px;color:var(--ink-2)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.about-text p{margin-bottom:14px;color:var(--ink-2)}
+.about-card{
+  background:var(--brand-soft);border-radius:var(--radius);padding:26px;
+}
+.about-card h3{font-size:1.05rem;color:var(--brand-deep);margin-bottom:14px}
+.dl-list li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed #c9cff0;font-size:.94rem}
+.dl-list li:last-child{border-bottom:none}
+.dl-list .k{color:var(--ink-2)}
+.dl-list .v{font-weight:600;color:var(--ink)}
+
+/* works / filter */
+.filter-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:8px 16px;border-radius:999px;cursor:pointer;font-size:.9rem;
+  transition:all .2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--brand-deep);outline-offset:2px}
+
+.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.work-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .25s ease,box-shadow .25s ease;
+  display:flex;flex-direction:column;
+}
+.work-card:hover,.work-card:focus-within{transform:translateY(-6px);box-shadow:0 18px 40px rgba(37,47,99,.14)}
+.work-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.work-body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.work-body .cate{font-size:.78rem;color:var(--brand-deep);font-weight:600}
+.work-body h3{font-size:1.05rem}
+.work-body p{font-size:.9rem;color:var(--ink-2);flex:1}
+.work-foot{display:flex;align-items:center;justify-content:space-between;padding-top:6px;border-top:1px dashed #e6e9f4;margin-top:6px}
+.like-btn{
+  display:inline-flex;align-items:center;gap:6px;border:none;background:transparent;
+  color:var(--ink-2);cursor:pointer;font-size:.86rem;font-family:inherit;
+  padding:4px 8px;border-radius:8px;transition:background .2s,color .2s;
+}
+.like-btn:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.like-btn.on{color:#e0476b}
+.like-btn.on .heart{color:#e0476b}
+.like-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* timeline */
+.timeline{position:relative;margin-top:10px;padding-left:26px;border-left:2px solid var(--brand-soft)}
+.tl-item{position:relative;padding:0 0 30px 22px}
+.tl-item::before{
+  content:"";position:absolute;left:-33px;top:6px;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px #fff,0 0 0 6px var(--brand-soft);
+}
+.tl-item time{font-size:.82rem;color:var(--brand-deep);font-weight:700;letter-spacing:.5px}
+.tl-item h3{font-size:1.05rem;margin:4px 0 6px}
+.tl-item p{color:var(--ink-2);font-size:.94rem}
+
+/* lifestyle grid */
+.life-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.life-card{
+  border-radius:var(--radius);overflow:hidden;background:var(--card);
+  border:1px solid var(--line);box-shadow:var(--shadow);
+  transition:transform .25s;
+}
+.life-card:hover{transform:translateY(-4px)}
+.life-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.life-card .txt{padding:20px}
+.life-card h3{font-size:1.1rem;margin-bottom:8px}
+.life-card p{color:var(--ink-2);font-size:.94rem}
+
+/* FAQ */
+.faq{max-width:860px;margin:0 auto}
+.faq-item{border:1px solid var(--line);border-radius:14px;margin-bottom:12px;background:#fff;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:16px 20px;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:14px;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-4px}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-deep)}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px}
+.faq-item.open .faq-a{padding-bottom:16px}
+.faq-a p{color:var(--ink-2);font-size:.94rem}
+
+/* comment */
+.comment-box{max-width:860px;margin:0 auto}
+.comment-form{display:flex;gap:12px;margin-bottom:24px;flex-wrap:wrap}
+.comment-form input,.comment-form textarea{
+  font-family:inherit;font-size:.95rem;padding:12px 14px;border:1px solid var(--line);
+  border-radius:10px;background:#fff;color:var(--ink);flex:1 1 200px;
+}
+.comment-form textarea{flex:1 1 100%;min-height:88px;resize:vertical}
+.comment-form input:focus,.comment-form textarea:focus{outline:2px solid var(--brand);border-color:transparent}
+.btn{
+  display:inline-block;border:none;border-radius:10px;padding:11px 22px;cursor:pointer;
+  font-family:inherit;font-size:.95rem;font-weight:600;transition:background .2s,transform .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(91,108,255,.3)}
+.btn-primary:hover{background:var(--brand-deep)}
+.btn-primary:active{transform:scale(.97)}
+.btn-ghost{background:var(--brand-soft);color:var(--brand-deep)}
+.btn-ghost:hover{background:#e1e5ff}
+.comment-list .cmt{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px;
+}
+.cmt-top{display:flex;justify-content:space-between;font-size:.85rem;color:var(--ink-2);margin-bottom:6px}
+.cmt-top b{color:var(--ink)}
+.cmt p{font-size:.94rem}
+.cmt-actions{margin-top:10px;display:flex;gap:8px}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(24,29,50,.55);display:none;
+  align-items:center;justify-content:center;padding:20px;z-index:500;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:26px;box-shadow:0 30px 70px rgba(0,0,0,.3);
+}
+.modal h3{margin-bottom:10px;color:var(--brand-deep)}
+.modal p{color:var(--ink-2);font-size:.94rem;margin-bottom:18px}
+.modal .close-row{display:flex;justify-content:flex-end}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:11px 22px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:600;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+footer.site-foot{background:#1a1f33;color:#b9c0d6;padding:52px 0 26px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px}
+.foot-col h4{color:#fff;font-size:1rem;margin-bottom:14px}
+.foot-col p{font-size:.9rem;line-height:1.9}
+.foot-col ul li{margin-bottom:8px;font-size:.9rem}
+.foot-col ul a{color:#b9c0d6}
+.foot-col ul a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #2c3350;margin-top:34px;padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.85rem}
+.foot-bottom a{color:#b9c0d6}
+
+/* back to top */
+.to-top{
+  position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 10px 22px rgba(91,108,255,.4);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:400;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* reveal motion */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* focus */
+:focus-visible{outline:2px solid var(--brand-deep);outline-offset:3px}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .hero h1{font-size:1.85rem}
+  .works-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main-nav{
+    display:none;width:100%;order:3;
+    border-top:1px solid var(--line);padding-top:10px;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:2px}
+  nav.main-nav a{display:block;padding:11px 14px}
+  .head-inner{flex-wrap:wrap;justify-content:space-between}
+  .hero{padding:40px 0 36px}
+  .hero h1{font-size:1.6rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  section{padding:48px 0}
+  .sec-head h2{font-size:1.4rem}
+  .about-grid,.life-grid{grid-template-columns:1fr}
+  .works-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .to-top{right:14px;bottom:16px;width:42px;height:42px}
+}
+@media (max-width:420px){
+  body{font-size:15px}
+  .hero h1{font-size:1.42rem}
+  .stat b{font-size:1.3rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-head">
+  <div class="container head-inner">
+    <a class="logo" href="#top" aria-label="白鹿的尿眼 首页"><span class="dot" aria-hidden="true"></span>白鹿的尿眼</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于白鹿</a></li>
+        <li><a href="#works">作品盘点</a></li>
+        <li><a href="#timeline">近期动态</a></li>
+        <li><a href="#life">生活日常</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#interact">粉丝互动</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <h1>欢迎来到<span class="hl">白鹿的尿眼</span><br>一份属于白鹿粉丝的资讯与记录</h1>
+          <p class="lead">「白鹿的尿眼」是一个专注白鹿个人公开信息与作品脉络的粉丝资讯站。我们整理白鹿的基本资料、代表作品、近期动态与生活片段，用清晰的栏目和可检索的内容，帮助每一位关注白鹿的朋友快速了解她的成长轨迹，也记录那些正在被讨论的角色与瞬间。</p>
+          <div class="hero-tags">
+            <span class="tag">个人资料</span>
+            <span class="tag">影视作品</span>
+            <span class="tag">粉丝互动</span>
+            <span class="tag">生活日常</span>
+            <span class="tag">近期动态</span>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>6</b><span>精选资讯栏目</span></div>
+            <div class="stat"><b>12+</b><span>代表作品梳理</span></div>
+            <div class="stat"><b>4</b><span>生活主题记录</span></div>
+            <div class="stat"><b>每日</b><span>内容更新维护</span></div>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" alt="白鹿的尿眼资讯站页面主视觉，展现演员白鹿的影像氛围" width="900" height="640" loading="eager">
+          <figcaption class="hero-caption">白鹿的尿眼 · 影像氛围记录</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">关于白鹿</span>
+        <h2>从基础资料开始，认识白鹿的成长轨迹</h2>
+        <p>在「白鹿的尿眼」的关于白鹿栏目中，我们把公开可查的信息整理成易于阅读的卡片，让新粉丝可以快速建立对白鹿的基本认识。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>白鹿是一名活跃在影视与综艺领域的青年演员，凭借自然细腻的表演和亲和力十足的银幕形象，逐步积累了稳定的观众基础。从早期的短剧尝试到后来的长剧集拍摄，她的角色跨度不断拉大，既有古装题材中的温婉人物，也有现代都市剧中的独立女性形象。</p>
+          <p>「白鹿的尿眼」整理的内容以公开作品与公开活动为主，不做隐私解读，也不渲染未经证实的传闻。我们希望栏目呈现的是一份可查、可读、可分享的资料型内容：她的角色、她的作品、她的表达，以及那些被观众记住的瞬间。</p>
+          <p>对于正在寻找白鹿作品脉络的观众来说，本站可以作为入门索引；对于长期关注她的粉丝来说，这里则是一个可以按时间顺序回顾成长节点的轻量档案库。栏目会持续补充作品清单、角色解析与活动记录，让内容随讨论不断丰富。</p>
+        </div>
+        <aside class="about-card reveal" aria-label="白鹿资料卡">
+          <h3>资料一览</h3>
+          <ul class="dl-list">
+            <li><span class="k">姓名</span><span class="v">白鹿</span></li>
+            <li><span class="k">职业</span><span class="v">演员</span></li>
+            <li><span class="k">主要方向</span><span class="v">影视剧集 · 综艺</span></li>
+            <li><span class="k">代表题材</span><span class="v">古装 · 都市情感</span></li>
+            <li><span class="k">粉丝关注点</span><span class="v">角色塑造 · 生活分享</span></li>
+            <li><span class="k">本站定位</span><span class="v">公开信息整理</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">作品盘点</span>
+        <h2>按类型筛选，查看白鹿的代表角色与作品</h2>
+        <p>点击标签即可在前端筛选作品卡片。每张卡片都附有角色方向与简介，方便快速定位感兴趣的内容。</p>
+      </div>
+      <div class="filter-bar reveal" role="group" aria-label="作品类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="古装">古装</button>
+        <button class="chip" data-filter="都市">都市</button>
+        <button class="chip" data-filter="综艺">综艺</button>
+        <button class="chip" data-filter="短剧">短剧</button>
+      </div>
+      <div class="works-grid" id="worksGrid">
+        <article class="work-card reveal" data-cate="古装">
+          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=80" alt="白鹿的古装题材角色影像氛围示意图" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="cate">古装</span>
+            <h3>古装情感剧中的温婉人物</h3>
+            <p>以细腻的情绪递进呈现人物成长，从克制到外放的层次转换，是白鹿在古装题材中的常见表演路径。</p>
+            <div class="work-foot">
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="num">128</span></button>
+              <span style="font-size:.8rem;color:var(--ink-2)">读者评分型示例</span>
+            </div>
+          </div>
+        </article>
+        <article class="work-card reveal" data-cate="都市">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80" alt="白鹿的都市情感剧角色与城市夜景氛围图" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="cate">都市</span>
+            <h3>都市情感剧里的独立女性</h3>
+            <p>聚焦职场与情感双线叙事，角色在压力与选择中逐渐清晰自我方向，表演更强调生活质感。</p>
+            <div class="work-foot">
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="num">96</span></button>
+              <span style="font-size:.8rem;color:var(--ink-2)">读者评分型示例</span>
+            </div>
+          </div>
+        </article>
+        <article class="work-card reveal" data-cate="综艺">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=80" alt="白鹿参与综艺节目时的舞台与灯光氛围图" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="cate">综艺</span>
+            <h3>综艺节目中的真实反应</h3>
+            <p>在轻松的游戏与对话环节中，白鹿的即时反应与团队协作成为节目讨论点，也拉近了与观众的距离。</p>
+            <div class="work-foot">
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="num">74</span></button>
+              <span style="font-size:.8rem;color:var(--ink-2)">读者评分型示例</span>
+            </div>
+          </div>
+        </article>
+        <article class="work-card reveal" data-cate="短剧">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=80" alt="白鹿早期短剧尝试的拍摄氛围示意图" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="cate">短剧</span>
+            <h3>早期短剧的表演起点</h3>
+            <p>节奏紧凑的短剧拍摄锻炼了镜头感与情绪转换速度，这些经验后来成为她进入长剧集的重要基础。</p>
+            <div class="work-foot">
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="num">61</span></button>
+              <span style="font-size:.8rem;color:var(--ink-2)">读者评分型示例</span>
+            </div>
+          </div>
+        </article>
+        <article class="work-card reveal" data-cate="古装">
+          <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80" alt="白鹿古装角色服饰与造型风格示意图" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="cate">古装</span>
+            <h3>类型化角色的差异化表达</h3>
+            <p>同样是古装题材，白鹿在不同人物处理上会调整语气与节奏，避免角色同质化，让观众产生辨识度。</p>
+            <div class="work-foot">
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="num">83</span></button>
+              <span style="font-size:.8rem;color:var(--ink-2)">读者评分型示例</span>
+            </div>
+          </div>
+        </article>
+        <article class="work-card reveal" data-cate="都市">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="白鹿都市剧职场场景的办公空间氛围图" width="800" height="500" loading="lazy">
+          <div class="work-body">
+            <span class="cate">都市</span>
+            <h3>职场线与情感线的平衡</h3>
+            <p>都市剧要求表演更贴近日常节奏，白鹿在台词处理与肢体细节上更注重真实感，让人物显得可信。</p>
+            <div class="work-foot">
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="num">55</span></button>
+              <span style="font-size:.8rem;color:var(--ink-2)">读者评分型示例</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="filterEmpty" style="display:none;color:var(--ink-2);padding:20px 0">当前筛选下暂无作品，试试其他标签。</p>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">近期动态</span>
+        <h2>白鹿近期公开动态的时间脉络</h2>
+        <p>按时间顺序整理公开活动与作品相关信息，便于快速回顾讨论热度较高的节点。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item reveal">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>新剧角色讨论度上升</h3>
+          <p>围绕角色成长线与情感选择的讨论在观众中持续升温，相关片段的表演细节被多次提及，成为近期讨论重点。</p>
+        </article>
+        <article class="tl-item reveal">
+          <time datetime="2026-10-27">2026 年 10 月 27 日</time>
+          <h3>公开活动造型引发关注</h3>
+          <p>在一次公开活动中，白鹿的整体造型风格被粉丝讨论，相关影像内容在社交平台获得较集中的转发与二次创作。</p>
+        </article>
+        <article class="tl-item reveal">
+          <time datetime="2026-09-30">2026 年 9 月 30 日</time>
+          <h3>综艺片段成为话题点</h3>
+          <p>节目中的互动环节因真实反应而获得关注，观众对她在轻松语境下的表达方式给予较高评价，形成新的讨论切片。</p>
+        </article>
+        <article class="tl-item reveal">
+          <time datetime="2026-08-15">2026 年 8 月 15 日</time>
+          <h3>作品回顾内容集中出现</h3>
+          <p>随着多部旧作被重新观看，围绕白鹿角色跨度的回顾内容增多，观众开始从更长的时间维度评价她的表演路径。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="life">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">生活日常</span>
+        <h2>镜头之外，白鹿的生活化表达</h2>
+        <p>生活化内容让观众看到角色之外的一面：轻松的分享、日常的节奏，以及对工作与生活的平衡方式。</p>
+      </div>
+      <div class="life-grid">
+        <article class="life-card reveal">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" alt="白鹿生活日常中的咖啡与阅读场景氛围图" width="900" height="506" loading="lazy">
+          <div class="txt">
+            <h3>慢节奏的日常片段</h3>
+            <p>在拍摄间隙，白鹿偶尔会分享阅读、咖啡与散步的日常。这些内容没有过多修饰，却让观众感受到一种稳定的生活节奏，也让「白鹿的尿眼」的资料页多了一层贴近生活的温度。</p>
+          </div>
+        </article>
+        <article class="life-card reveal">
+          <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=900&q=80" alt="白鹿参与户外运动与自然场景的氛围图" width="900" height="506" loading="lazy">
+          <div class="txt">
+            <h3>运动与状态管理</h3>
+            <p>面对高强度的拍摄周期，状态管理成为演员的重要课题。公开分享中可以看到她对运动与作息规律的重视，这种自我管理也间接反映在镜头前的稳定表现上。</p>
+          </div>
+        </article>
+        <article class="life-card reveal">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="白鹿旅行与自然风景记录的氛围图" width="900" height="506" loading="lazy">
+          <div class="txt">
+            <h3>旅行中的观察积累</h3>
+            <p>旅行与城市漫步是很多演员积累观察的方式。白鹿在不同城市的短暂停留，常被粉丝视为角色理解的潜在素材来源，也让日常记录显得更具层次。</p>
+          </div>
+        </article>
+        <article class="life-card reveal">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="白鹿与团队协作交流的工作场景氛围图" width="900" height="506" loading="lazy">
+          <div class="txt">
+            <h3>团队协作与片场日常</h3>
+            <p>一部作品的完成依赖台前幕后的共同协作。围绕片场日常的公开信息，常能看到白鹿与团队沟通、对戏准备的过程，这些细节也构成了「白鹿的尿眼」内容整理的一部分。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于白鹿与本站的常见问题</h2>
+        <p>点击问题即可展开答案，帮助你更快了解栏目定位与内容整理方式。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">「白鹿的尿眼」主要整理哪些内容？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>本站以白鹿的公开作品、公开活动与生活化分享为主线，整理资料卡、作品盘点、近期动态与常见问答，内容以可读性和可检索性为目标，不做隐私解读。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">作品卡片上的点赞数字会变化吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>会。点击作品卡片右下角的爱心按钮即可切换点赞状态，数字会即时加减，并在按钮高亮状态上给出反馈。该功能仅用于前端交互演示。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">如何快速找到某一类型的作品？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>在作品盘点区域上方有类型筛选标签，包括全部、古装、都市、综艺与短剧。点击任一标签即可在前端筛选卡片，再次点击「全部」可恢复完整列表。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" aria-expanded="false">页面内容会持续更新吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>栏目会围绕作品上线、公开活动与讨论热点定期补充内容，保持信息结构与阅读体验的稳定，同时让资料页保持新鲜度。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="interact">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">粉丝互动</span>
+        <h2>留下你的看法，参与白鹿话题讨论</h2>
+        <p>你可以发布评论、点赞或复制页面链接分享给朋友。评论仅保存在当前页面，刷新后恢复初始状态。</p>
+      </div>
+      <div class="comment-box">
+        <form class="comment-form" id="commentForm">
+          <input type="text" id="cmtName" placeholder="你的昵称" maxlength="20" aria-label="你的昵称" required>
+          <textarea id="cmtText" placeholder="说说你对白鹿作品的看法……" maxlength="200" aria-label="评论内容" required></textarea>
+          <button class="btn btn-primary" type="submit">发布评论</button>
+          <button class="btn btn-ghost" type="button" id="copyBtn">复制链接</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享页面</button>
+        </form>
+        <div class="comment-list" id="commentList">
+          <article class="cmt">
+            <div class="cmt-top"><b>鹿鸣小站</b><span>2026-11-20</span></div>
+            <p>很喜欢这里把作品按类型整理的方式，找古装角色的时候特别方便，希望继续补充。</p>
+            <div class="cmt-actions"><button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="num">12</span></button></div>
+          </article>
+          <article class="cmt">
+            <div class="cmt-top"><b>夜航星</b><span>2026-11-22</span></div>
+            <p>生活日常那部分读起来很舒服，节奏不吵，适合慢慢看。白鹿的尿眼这个名字也挺有记忆点。</p>
+            <div class="cmt-actions"><button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="num">8</span></button></div>
+          </article>
+          <article class="cmt">
+            <div class="cmt-top"><b>一颗栗子</b><span>2026-11-28</span></div>
+            <p>时间线做得清楚，回顾近期动态时不用来回翻，期待后续补更多作品解析。</p>
+            <div class="cmt-actions"><button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="num">15</span></button></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-col">
+        <h4>白鹿的尿眼</h4>
+        <p>一个以白鹿公开作品与生活化分享为主线的粉丝资讯站，用清晰的栏目整理资料、作品与动态，方便读者按需检索与回顾。</p>
+      </div>
+      <div class="foot-col">
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#about">关于白鹿</a></li>
+          <li><a href="#works">作品盘点</a></li>
+          <li><a href="#timeline">近期动态</a></li>
+          <li><a href="#life">生活日常</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>内容说明</h4>
+        <ul>
+          <li>资料以公开信息为基础整理</li>
+          <li>作品卡片支持类型筛选与点赞</li>
+          <li>评论与互动仅用于前端演示</li>
+          <li>页面更新日期：2026-12-03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 白鹿的尿眼 · 粉丝资讯与作品整理</span>
+      <span><a href="#top">回到顶部</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">这是一条前端提示信息。</p>
+    <div class="close-row"><button class="btn btn-primary" id="modalClose" type="button">知道了</button></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "白鹿的尿眼",
+  "url": "https://www.bailudeyuanyan.example.com/",
+  "description": "白鹿的尿眼是演员白鹿的个人粉丝资讯站，整理白鹿的个人资料、影视作品、生活日常与粉丝互动内容。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "白鹿的尿眼"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.bailudeyuanyan.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+    navToggle.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal();
+  });
+
+  /* 点赞（事件委托，支持动态评论） */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    var numEl = btn.querySelector('.num');
+    var count = parseInt(numEl.textContent, 10) || 0;
+    var on = btn.classList.toggle('on');
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    numEl.textContent = on ? count + 1 : Math.max(0, count - 1);
+  });
+
+  /* 作品筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#worksGrid .work-card');
+  var emptyTip = document.getElementById('filterEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var filter = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = filter === 'all' || card.getAttribute('data-cate') === filter;
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var a = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 评论发布 */
+  var commentForm = document.getElementById('commentForm');
+  var commentList = document.getElementById('commentList');
+  var cmtName = document.getElementById('cmtName');
+  var cmtText = document.getElementById('cmtText');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = cmtName.value.trim();
+    var text = cmtText.value.trim();
+    if(!name || !text){
+      showToast('请填写昵称和评论内容');
+      return;
+    }
+    var now = new Date();
+    var dateStr = now.getFullYear() + '-' +
+      String(now.getMonth()+1).padStart(2,'0') + '-' +
+      String(now.getDate()).padStart(2,'0');
+    var article = document.createElement('article');
+    article.className = 'cmt';
+    var top = document.createElement('div');
+    top.className = 'cmt-top';
+    var b = document.createElement('b');
+    b.textContent = name;
+    var span = document.createElement('span');
+    span.textContent = dateStr + ' · 刚刚';
+    top.appendChild(b); top.appendChild(span);
+    var p = document.createElement('p');
+    p.textContent = text;
+    var actions = document.createElement('div');
+    actions.className = 'cmt-actions';
+    var btn = document.createElement('button');
+    btn.className = 'like-btn';
+    btn.setAttribute('aria-pressed','false');
+    btn.innerHTML = '<span class="heart" aria-hidden="true">♥</span><span class="num">0</span>';
+    actions.appendChild(btn);
+    article.appendChild(top); article.appendChild(p); article.appendChild(actions);
+    commentList.insertBefore(article, commentList.firstChild);
+    cmtText.value = '';
+    showToast('评论已发布');
+    showToast('评论已发布');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    function fail(){ showToast('复制失败，请手动复制地址栏链接'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fail);
+    }else{
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        done();
+      }catch(err){ fail(); }
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var shareData = {
+      title: '白鹿的尿眼',
+      text: '白鹿的个人资料与作品整理，一起看看。',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(shareData).then(function(){
+        showToast('已打开系统分享');
+      }).catch(function(){
+        openModal('分享页面', '复制页面地址后即可分享给朋友：' + window.location.href);
+      });
+    }else{
+      openModal('分享页面', '当前浏览器不支持一键分享，你可以复制页面地址分享给朋友：' + window.location.href);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  if('IntersectionObserver' in window){
+    var observer = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          observer.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ observer.observe(el); });
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+  </html>
